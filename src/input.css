@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Animasi fade-in dari prototype Figma (Navigation -> Headline -> tombol
+ * muncul berurutan). Tiap elemen .reveal mengatur waktunya lewat variabel:
+ *   --d : delay   (mis. [--d:120ms])
+ *   --t : durasi  (mis. [--t:650ms])
+ */
+@keyframes reveal-fade {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.reveal {
+  opacity: 0;
+  animation: reveal-fade var(--t, 500ms) ease-out var(--d, 0ms) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    animation: none;
+  }
+}
+
+/*
+ * Muncul perlahan saat digulir ke area layar (galeri & kartu proyek).
+ * Class .scroll-reveal ditambahkan oleh script.js ke elemen [data-scroll-reveal],
+ * jadi kalau JavaScript mati, kontennya tetap tampil normal.
+ */
+.scroll-reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 600ms ease-out, transform 600ms ease-out;
+}
+
+.scroll-reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

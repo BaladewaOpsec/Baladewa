@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="id" class="motion-safe:scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Get Started — Baladewa Dept</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400&family=Barlow+Condensed:wght@400;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS hasil build (standalone) -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="min-h-screen bg-page font-body text-ink antialiased">
+  <div class="flex min-h-screen flex-col">
+
+    <header class="flex h-[88px] shrink-0 items-center justify-between gap-4 overflow-hidden border-y border-line bg-surface px-4 md:px-14">
+      <a href="index.html" class="flex shrink-0 items-center" aria-label="Baladewa Dept — beranda">
+        <img src="assets/logo.png" alt="Logo Baladewa Dept" class="size-14 -scale-x-100 object-cover md:size-[88px]" />
+      </a>
+
+      <p class="flex-1 font-display text-[22px] font-bold leading-none text-ink md:pl-10 md:text-[28px]">
+        BALADEWA TECHNOLOGY
+      </p>
+
+      <nav aria-label="Navigasi utama" class="flex items-start gap-4 md:gap-8">
+        <a
+          href="index.html"
+          class="group flex min-w-12 flex-col items-center gap-2 font-body text-[15px] text-muted/70 transition-colors hover:text-muted focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
+        >
+          <span>Home</span>
+          <span class="h-[2px] w-[34px] bg-transparent transition-colors group-hover:bg-accent/60" aria-hidden="true"></span>
+        </a>
+        <a
+          href="about-us.html"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="group flex min-w-12 flex-col items-center gap-2 font-body text-[15px] text-muted/70 transition-colors hover:text-muted focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
+        >
+          <span>About Us</span>
+          <span class="h-[2px] w-[34px] bg-transparent transition-colors group-hover:bg-accent/60" aria-hidden="true"></span>
+          <span class="sr-only">(membuka tab baru)</span>
+        </a>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- ===== Hero ===== -->
+      <section id="beranda" class="border-b border-line bg-surface px-4 py-12 md:px-14 md:py-24" aria-label="Perkenalan">
+        <div class="mx-auto grid w-full max-w-[1100px] items-center gap-10 md:grid-cols-[3fr_2fr] md:gap-16">
+          <div>
+            <p class="font-display text-lg font-bold tracking-widest text-accent">PORTOFOLIO</p>
+            <h1 class="mt-3 font-display text-6xl font-bold leading-[0.95] text-ink md:text-8xl">Ir. Muhammad Raffa<br />Abdul H S.T, M.T</h1>
+            <p class="mt-5 font-body text-xl text-muted md:text-2xl">Founder / Baladewa Special Action Group 1 (BSAG-1)</p>
+            <p class="mt-6 max-w-prose text-base leading-relaxed text-muted md:text-lg">
+              BSAG-1 Berspesialisasi dalam bidang Teknologi, terutama bidang IoT dan Engineering.
+            </p>
+            <div class="mt-8 flex flex-wrap gap-4">
+              <a href="#proyek" class="inline-flex h-14 items-center justify-center border border-ink bg-ink px-8 font-display text-xl font-bold leading-none text-white transition-colors hover:bg-ink/85 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">LIHAT PROYEK</a>
+              <a href="#kontak" class="inline-flex h-14 items-center justify-center border border-accent bg-white px-8 font-display text-xl font-bold leading-none text-ink transition-colors hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">HUBUNGI SAYA</a>
+            </div>
+          </div>
+
+          <!-- Foto profil: simpan sebagai assets/profil.jpg -->
+          <div class="relative aspect-[4/5] w-full overflow-hidden border border-line bg-stage">
+            <span class="absolute inset-0 grid place-items-center px-4 text-center font-body text-sm text-muted/70">
+              Foto profil<br />assets/profil.jpg
+            </span>
+            <img src="assets/profil.jpg" alt="Foto profil" data-placeholder class="absolute inset-0 size-full object-cover" />
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Tentang ===== -->
+      <section id="tentang" class="border-b border-line bg-white px-4 py-14 md:px-14 md:py-20" aria-labelledby="judul-tentang">
+        <div class="mx-auto grid w-full max-w-[1100px] gap-10 md:grid-cols-[1fr_2fr] md:gap-16">
+          <div>
+            <h2 id="judul-tentang" class="font-display text-4xl font-bold leading-none text-ink md:text-5xl">TENTANG SAYA</h2>
+            <div class="mt-5 h-[2px] w-16 bg-accent" aria-hidden="true"></div>
+          </div>
+          <div>
+            <p class="max-w-prose text-base leading-relaxed text-muted md:text-lg">
+              BSAG Lahir dari sebuah proyek protipe kecil yang diabadikan "EWS IOT FLOOD PROTOTYPE" riwayatnya masih bisa diakses hingga hari ini via website I30 IYSA.
+            </p>
+            <p class="mt-4 max-w-prose text-base leading-relaxed text-muted md:text-lg">
+              Dari proyek itu, BSAG berkembang menjadi sebuah tim yang berspesialisasi dalam bidang IoT, Eletronics Engineering, Mechatronics Engineering hingga Software Engineering. BSAG juga menawarkan jasa konsultasi profesional untuk beberapa proyek yang membutuhkan keahlian khusus. Beberapa proyek yang sudah dikerjakan BSAG bisa dilihat di bagian Proyek Pilihan.
+            </p>
+
+            <h3 class="mt-10 font-display text-2xl font-bold text-ink">KEAHLIAN</h3>
+            <ul class="mt-4 flex flex-wrap gap-2"><li class="border border-accent bg-surface px-4 py-2 text-sm text-ink">Internet Of Things</li><li class="border border-accent bg-surface px-4 py-2 text-sm text-ink">System Monitoring</li><li class="border border-accent bg-surface px-4 py-2 text-sm text-ink">Embedded Systems Engineering</li><li class="border border-accent bg-surface px-4 py-2 text-sm text-ink">PLC (Programmable Logic Controller)</li><li class="border border-accent bg-surface px-4 py-2 text-sm text-ink">Early Warning Systems</li><li class="border border-accent bg-surface px-4 py-2 text-sm text-ink">Electrical Installation</li><li class="border border-accent bg-surface px-4 py-2 text-sm text-ink">Gateway Development</li></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Proyek ===== -->
+      <section id="proyek" class="border-b border-line bg-surface px-4 py-14 md:px-14 md:py-20" aria-labelledby="judul-proyek">
+        <div class="mx-auto w-full max-w-[1100px]">
+          <h2 id="judul-proyek" class="font-display text-4xl font-bold leading-none text-ink md:text-5xl">PROYEK PILIHAN</h2>
+          <div class="mt-5 h-[2px] w-16 bg-accent" aria-hidden="true"></div>
+          <!-- Untuk menambah proyek, salin satu blok <article> di bawah ini -->
+          <div class="mt-10 grid gap-8 md:mt-12 md:grid-cols-2">
+          <article data-scroll-reveal class="flex flex-col border border-line bg-white">
+            <div class="relative aspect-[4/3] w-full overflow-hidden border border-line bg-stage">
+            <span class="absolute inset-0 grid place-items-center px-4 text-center font-body text-sm text-muted/70">
+              Proyek 1<br />1024 × 768 px<br />assets/proyek-1.jpg
+            </span>
+            <img src="assets/proyek-1.jpg" alt="Proyek 1" data-placeholder loading="lazy" class="absolute inset-0 size-full object-cover" />
+          </div>
+            <div class="flex flex-1 flex-col p-6">
+              <ul class="flex flex-wrap gap-2" aria-label="Teknologi yang dipakai">
+                <li class="border border-line px-2 py-1 text-xs uppercase tracking-wide text-muted">Tag 1</li>
+                <li class="border border-line px-2 py-1 text-xs uppercase tracking-wide text-muted">Tag 2</li>
+                <li class="border border-line px-2 py-1 text-xs uppercase tracking-wide text-muted">Tag 3</li>
+              </ul>
+              <h3 class="mt-4 font-display text-2xl font-bold leading-tight text-ink md:text-3xl">JUDUL PROYEK 1</h3>
+              <p class="mt-3 flex-1 text-base leading-relaxed text-muted">
+                Jelaskan proyek ini dalam dua sampai tiga kalimat: masalah yang diselesaikan, peranmu, dan hasilnya.
+              </p>
+              <!-- Ganti href dengan link proyek (demo, GitHub, atau halaman detail) -->
+              <a href="#proyek" class="group mt-6 inline-flex w-fit items-center gap-2 font-display text-lg font-bold text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">
+                <span class="border-b-2 border-accent">LIHAT DETAIL</span>
+                <span class="transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+          <article data-scroll-reveal class="flex flex-col border border-line bg-white">
+            <div class="relative aspect-[4/3] w-full overflow-hidden border border-line bg-stage">
+            <span class="absolute inset-0 grid place-items-center px-4 text-center font-body text-sm text-muted/70">
+              Proyek 2<br />1024 × 768 px<br />assets/proyek-2.jpg
+            </span>
+            <img src="assets/proyek-2.jpg" alt="Proyek 2" data-placeholder loading="lazy" class="absolute inset-0 size-full object-cover" />
+          </div>
+            <div class="flex flex-1 flex-col p-6">
+              <ul class="flex flex-wrap gap-2" aria-label="Teknologi yang dipakai">
+                <li class="border border-line px-2 py-1 text-xs uppercase tracking-wide text-muted">Tag 1</li>
+                <li class="border border-line px-2 py-1 text-xs uppercase tracking-wide text-muted">Tag 2</li>
+                <li class="border border-line px-2 py-1 text-xs uppercase tracking-wide text-muted">Tag 3</li>
+              </ul>
+              <h3 class="mt-4 font-display text-2xl font-bold leading-tight text-ink md:text-3xl">JUDUL PROYEK 2</h3>
+              <p class="mt-3 flex-1 text-base leading-relaxed text-muted">
+                Jelaskan proyek ini dalam dua sampai tiga kalimat: masalah yang diselesaikan, peranmu, dan hasilnya.
+              </p>
+              <!-- Ganti href dengan link proyek (demo, GitHub, atau halaman detail) -->
+              <a href="#proyek" class="group mt-6 inline-flex w-fit items-center gap-2 font-display text-lg font-bold text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">
+                <span class="border-b-2 border-accent">LIHAT DETAIL</span>
+                <span class="transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+          <article data-scroll-reveal class="flex flex-col border border-line bg-white">
+            <div class="relative aspect-[4/3] w-full overflow-hidden border border-line bg-stage">
+            <span class="absolute inset-0 grid place-items-center px-4 text-center font-body text-sm text-muted/70">
+              Proyek 3<br />1024 × 768 px<br />assets/proyek-3.jpg
+            </span>
+            <img src="assets/proyek-3.jpg" alt="Proyek 3" data-placeholder loading="lazy" class="absolute inset-0 size-full object-cover" />
+          </div>
+            <div class="flex flex-1 flex-col p-6">
+              <ul class="flex flex-wrap gap-2" aria-label="Teknologi yang dipakai">
+                <li class="border border-line px-2 py-1 text-xs uppercase tracking-wide text-muted">Tag 1</li>
+                <li class="border border-line px-2 py-1 text-xs uppercase tracking-wide text-muted">Tag 2</li>
+                <li class="border border-line px-2 py-1 text-xs uppercase tracking-wide text-muted">Tag 3</li>
+              </ul>
+              <h3 class="mt-4 font-display text-2xl font-bold leading-tight text-ink md:text-3xl">JUDUL PROYEK 3</h3>
+              <p class="mt-3 flex-1 text-base leading-relaxed text-muted">
+                Jelaskan proyek ini dalam dua sampai tiga kalimat: masalah yang diselesaikan, peranmu, dan hasilnya.
+              </p>
+              <!-- Ganti href dengan link proyek (demo, GitHub, atau halaman detail) -->
+              <a href="#proyek" class="group mt-6 inline-flex w-fit items-center gap-2 font-display text-lg font-bold text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">
+                <span class="border-b-2 border-accent">LIHAT DETAIL</span>
+                <span class="transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+          <article data-scroll-reveal class="flex flex-col border border-line bg-white">
+            <div class="relative aspect-[4/3] w-full overflow-hidden border border-line bg-stage">
+            <span class="absolute inset-0 grid place-items-center px-4 text-center font-body text-sm text-muted/70">
+              Proyek 4<br />1024 × 768 px<br />assets/proyek-4.jpg
+            </span>
+            <img src="assets/proyek-4.jpg" alt="Proyek 4" data-placeholder loading="lazy" class="absolute inset-0 size-full object-cover" />
+          </div>
+            <div class="flex flex-1 flex-col p-6">
+              <ul class="flex flex-wrap gap-2" aria-label="Teknologi yang dipakai">
+                <li class="border border-line px-2 py-1 text-xs uppercase tracking-wide text-muted">Tag 1</li>
+                <li class="border border-line px-2 py-1 text-xs uppercase tracking-wide text-muted">Tag 2</li>
+                <li class="border border-line px-2 py-1 text-xs uppercase tracking-wide text-muted">Tag 3</li>
+              </ul>
+              <h3 class="mt-4 font-display text-2xl font-bold leading-tight text-ink md:text-3xl">JUDUL PROYEK 4</h3>
+              <p class="mt-3 flex-1 text-base leading-relaxed text-muted">
+                Jelaskan proyek ini dalam dua sampai tiga kalimat: masalah yang diselesaikan, peranmu, dan hasilnya.
+              </p>
+              <!-- Ganti href dengan link proyek (demo, GitHub, atau halaman detail) -->
+              <a href="#proyek" class="group mt-6 inline-flex w-fit items-center gap-2 font-display text-lg font-bold text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">
+                <span class="border-b-2 border-accent">LIHAT DETAIL</span>
+                <span class="transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Pengalaman & pendidikan ===== -->
+      <section id="pengalaman" class="border-b border-line bg-white px-4 py-14 md:px-14 md:py-20" aria-labelledby="judul-pengalaman">
+        <div class="mx-auto grid w-full max-w-[1100px] gap-10 md:grid-cols-[1fr_2fr] md:gap-16">
+          <div>
+            <h2 id="judul-pengalaman" class="font-display text-4xl font-bold leading-none text-ink md:text-5xl">PENGALAMAN<br />&amp; PENDIDIKAN</h2>
+            <div class="mt-5 h-[2px] w-16 bg-accent" aria-hidden="true"></div>
+          </div>
+          <ol class="ml-[7px] border-l-2 border-accent pl-6">
+            <li class="relative pb-10 last:pb-0">
+              <span class="absolute -left-[31px] top-1.5 size-3 border-2 border-accent bg-surface" aria-hidden="true"></span>
+              <p class="font-display text-lg font-bold tracking-wide text-accent">2024 — Sekarang</p>
+              <h3 class="mt-1 font-display text-2xl font-bold leading-tight text-ink">POSISI / PERAN</h3>
+              <p class="mt-1 text-sm text-muted/80">Nama instansi atau organisasi</p>
+              <p class="mt-3 max-w-prose text-base leading-relaxed text-muted">
+                Ceritakan tanggung jawab, pencapaian, atau hal yang kamu pelajari pada periode ini.
+              </p>
+            </li>
+            <li class="relative pb-10 last:pb-0">
+              <span class="absolute -left-[31px] top-1.5 size-3 border-2 border-accent bg-surface" aria-hidden="true"></span>
+              <p class="font-display text-lg font-bold tracking-wide text-accent">2022 — 2024</p>
+              <h3 class="mt-1 font-display text-2xl font-bold leading-tight text-ink">POSISI / PERAN</h3>
+              <p class="mt-1 text-sm text-muted/80">Nama instansi atau organisasi</p>
+              <p class="mt-3 max-w-prose text-base leading-relaxed text-muted">
+                Ceritakan tanggung jawab, pencapaian, atau hal yang kamu pelajari pada periode ini.
+              </p>
+            </li>
+            <li class="relative pb-10 last:pb-0">
+              <span class="absolute -left-[31px] top-1.5 size-3 border-2 border-accent bg-surface" aria-hidden="true"></span>
+              <p class="font-display text-lg font-bold tracking-wide text-accent">2019 — 2022</p>
+              <h3 class="mt-1 font-display text-2xl font-bold leading-tight text-ink">PENDIDIKAN / PROGRAM</h3>
+              <p class="mt-1 text-sm text-muted/80">Nama sekolah atau kampus</p>
+              <p class="mt-3 max-w-prose text-base leading-relaxed text-muted">
+                Ceritakan tanggung jawab, pencapaian, atau hal yang kamu pelajari pada periode ini.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ===== Kontak ===== -->
+      <section id="kontak" class="border-b border-line bg-surface px-4 py-14 md:px-14 md:py-20" aria-labelledby="judul-kontak">
+        <div class="mx-auto w-full max-w-[1100px]">
+          <h2 id="judul-kontak" class="font-display text-4xl font-bold leading-none text-ink md:text-5xl">MARI BEKERJA SAMA</h2>
+          <div class="mt-5 h-[2px] w-16 bg-accent" aria-hidden="true"></div>
+          <p class="mt-6 max-w-prose text-base leading-relaxed text-muted md:text-lg">
+            Punya proyek, pertanyaan, atau ingin sekadar menyapa? Kirim pesan lewat email atau media sosial di bawah ini.
+          </p>
+
+          <div class="mt-8 flex flex-wrap gap-4">
+            <!-- Ganti dengan emailmu -->
+            <a href="mailto:email@contoh.com" class="inline-flex h-14 items-center justify-center border border-ink bg-ink px-8 font-display text-xl font-bold leading-none text-white transition-colors hover:bg-ink/85 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">email@contoh.com</a>
+          </div>
+
+          <!-- Ganti href dengan link akunmu -->
+          <ul class="mt-8 flex flex-wrap gap-x-8 gap-y-3 font-display text-xl font-bold text-ink">
+            <li><a href="#kontak" class="border-b-2 border-accent transition-colors hover:text-muted focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">LINKEDIN</a></li>
+            <li><a href="#kontak" class="border-b-2 border-accent transition-colors hover:text-muted focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">GITHUB</a></li>
+            <li><a href="#kontak" class="border-b-2 border-accent transition-colors hover:text-muted focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">INSTAGRAM</a></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-surface px-4 py-6 text-center text-sm text-muted md:px-14">
+      © 2026 Nama Kamu. Semua hak dilindungi.
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

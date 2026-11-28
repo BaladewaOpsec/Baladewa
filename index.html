@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Baladewa Dept — Home</title>
+  <meta name="description" content="Baladewa Dept — Your future leader born from here. Semarang." />
+
+  <!-- Font dari desain Figma: Barlow Condensed (Bold) & Archivo (Regular) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400&family=Barlow+Condensed:wght@700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS hasil build (standalone), sumbernya: src/input.css + tailwind.config.js -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="min-h-screen bg-page font-body text-ink antialiased">
+  <div class="flex min-h-screen flex-col">
+
+    <!-- ===== Navigation ===== -->
+    <header
+      class="reveal flex h-[88px] shrink-0 items-center justify-between gap-4 overflow-hidden border-y border-line bg-surface px-4 [--d:0ms] [--t:450ms] md:px-14"
+    >
+      <a href="index.html" class="flex shrink-0 items-center" aria-label="Baladewa Dept — beranda">
+        <!-- Di desain Figma logo ini dicerminkan secara horizontal -->
+        <img src="assets/logo.png" alt="Logo Baladewa Dept" class="size-14 -scale-x-100 object-cover md:size-[88px]" />
+      </a>
+
+      <p class="flex-1 font-display text-[22px] font-bold leading-none text-ink md:pl-10 md:text-[28px]">
+        BALADEWA DEPT
+      </p>
+
+      <nav aria-label="Navigasi utama" class="flex items-start gap-4 md:gap-8">
+        <a
+          href="index.html"
+          aria-current="page"
+          class="group flex min-w-12 flex-col items-center gap-2 font-body text-[15px] text-muted transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
+        >
+          <span>Home</span>
+          <span class="h-[2px] w-[34px] bg-accent" aria-hidden="true"></span>
+        </a>
+        <a
+          href="about-us.html"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="group flex min-w-12 flex-col items-center gap-2 font-body text-[15px] text-muted/70 transition-colors hover:text-muted focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
+        >
+          <span>About Us</span>
+          <span class="h-[2px] w-[34px] bg-transparent transition-colors group-hover:bg-accent/60" aria-hidden="true"></span>
+          <span class="sr-only">(membuka tab baru)</span>
+        </a>
+      </nav>
+    </header>
+
+    <main class="flex flex-1 flex-col">
+
+      <!-- ===== Headline visual ===== -->
+      <section
+        class="reveal relative shrink-0 overflow-hidden border-b border-line bg-stage [--d:120ms] [--t:650ms]"
+        aria-label="Headline"
+      >
+        <img
+          src="assets/hero.png"
+          alt="Your future leader born from here — Baladewa Department. Contact us: 6285641135090, Semarang"
+          class="block aspect-[1444/355] min-h-[180px] w-full rounded-[18px] object-cover object-left"
+        />
+        <div class="pointer-events-none absolute inset-0 rounded-[inherit] shadow-[inset_0px_4px_4px_0px_rgba(0,0,0,0.25)]"></div>
+      </section>
+
+      <!-- ===== Company introduction ===== -->
+      <section
+        class="flex flex-1 flex-col items-center border-b border-line bg-surface px-4 pb-10 pt-16 md:px-14 md:pt-[236px]"
+        aria-label="Menu utama"
+      >
+        <!-- Invitation -->
+        <div class="reveal w-full max-w-[384px] [--d:280ms] [--t:550ms]">
+          <a
+            href="get-started.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="group flex h-24 w-full items-center justify-between border border-accent bg-white px-8 transition-colors hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+          >
+            <span class="font-display text-2xl font-bold leading-none text-ink">GET STARTED</span>
+            <span class="relative h-5 w-7 shrink-0 transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">
+              <span class="absolute inset-[-2.61%_-3.73%_-2.61%_0]">
+                <img src="assets/arrow-1.svg" alt="" class="block size-full max-w-none" />
+              </span>
+            </span>
+            <span class="sr-only">(membuka tab baru)</span>
+          </a>
+        </div>
+
+        <!-- Company profile buttons -->
+        <div class="flex w-full max-w-[384px] flex-col gap-4">
+
+          <a
+            href="agenda.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="reveal group flex h-24 w-full items-center gap-4 border border-accent bg-white px-8 transition-colors [--d:400ms] [--t:550ms] hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+          >
+            <span class="relative size-14 shrink-0 rounded-[28px] border border-accent">
+              <img src="assets/archive.png" alt="" class="absolute inset-0 size-full rounded-[28px] object-cover" />
+            </span>
+            <span class="min-w-px flex-1 font-display text-2xl font-bold leading-none tracking-[-0.3px] text-ink">OUR AGENDA</span>
+            <span class="relative h-5 w-7 shrink-0 transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">
+              <span class="absolute inset-[-2.61%_-3.73%_-2.61%_0]">
+                <img src="assets/arrow-2.svg" alt="" class="block size-full max-w-none" />
+              </span>
+            </span>
+            <span class="sr-only">(membuka tab baru)</span>
+          </a>
+
+          <a
+            href="galeri.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="reveal group flex h-24 w-full items-center gap-4 border border-accent bg-white px-8 transition-colors [--d:500ms] [--t:550ms] hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+          >
+            <span class="relative size-14 shrink-0 rounded-[28px] border border-accent">
+              <img src="assets/team.png" alt="" class="absolute inset-0 size-full rounded-[28px] object-cover" />
+            </span>
+            <span class="min-w-px flex-1 font-display text-2xl font-bold leading-none tracking-[-0.3px] text-ink">GALERI</span>
+            <span class="relative h-5 w-7 shrink-0 transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">
+              <span class="absolute inset-[-2.61%_-3.73%_-2.61%_0]">
+                <img src="assets/arrow-2.svg" alt="" class="block size-full max-w-none" />
+              </span>
+            </span>
+            <span class="sr-only">(membuka tab baru)</span>
+          </a>
+
+          <a
+            href="about-us.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="reveal group flex h-24 w-full items-center gap-4 border border-accent bg-white px-8 transition-colors [--d:600ms] [--t:550ms] hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+          >
+            <span class="relative size-14 shrink-0 rounded-[28px] border border-accent">
+              <img src="assets/studio.png" alt="" class="absolute inset-0 size-full rounded-[28px] object-cover" />
+            </span>
+            <span class="min-w-px flex-1 font-display text-2xl font-bold leading-none tracking-[-0.3px] text-ink">ABOUT US</span>
+            <span class="relative h-5 w-7 shrink-0 transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">
+              <span class="absolute inset-[-2.61%_-3.73%_-2.61%_0]">
+                <img src="assets/arrow-2.svg" alt="" class="block size-full max-w-none" />
+              </span>
+            </span>
+            <span class="sr-only">(membuka tab baru)</span>
+          </a>
+
+          <a
+            href="https://zonefivecorps.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="reveal group flex h-24 w-full items-center gap-4 border border-accent bg-white px-8 transition-colors [--d:700ms] [--t:550ms] hover:bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+          >
+            <!-- Lingkaran gambar: letakkan file di assets/catalog.png (jika belum ada, ikon grid tampil) -->
+            <span class="relative size-14 shrink-0 overflow-hidden rounded-[28px] border border-accent bg-stage">
+              <span class="absolute inset-0 grid place-items-center text-muted/60" aria-hidden="true">
+                <svg viewBox="0 0 24 24" class="size-6" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <rect x="3.5" y="3.5" width="7" height="7" />
+                  <rect x="13.5" y="3.5" width="7" height="7" />
+                  <rect x="3.5" y="13.5" width="7" height="7" />
+                  <rect x="13.5" y="13.5" width="7" height="7" />
+                </svg>
+              </span>
+              <img src="assets/catalog.png" alt="" data-placeholder class="absolute inset-0 size-full rounded-[28px] object-cover" />
+            </span>
+            <span class="min-w-px flex-1 font-display text-2xl font-bold leading-none tracking-[-0.3px] text-ink">CATALOG</span>
+            <span class="relative h-5 w-7 shrink-0 transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true">
+              <span class="absolute inset-[-2.61%_-3.73%_-2.61%_0]">
+                <img src="assets/arrow-2.svg" alt="" class="block size-full max-w-none" />
+              </span>
+            </span>
+            <span class="sr-only">(membuka situs zonefivecorps.com di tab baru)</span>
+          </a>
+
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
